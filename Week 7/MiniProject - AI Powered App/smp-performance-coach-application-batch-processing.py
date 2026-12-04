@@ -66,6 +66,9 @@ incoming_days = [
     ("Day 33", 6.1,  5, 76),
     ("Day 34", 7.8,  9, 88),
     ("Day 35", 5.9,  6, 73),
+    ("Day 36", 9.0, 12, 100),
+    ("Day 37", 4.5, 2, 60),
+
 ]
 
 # Process all days, collect before printing
